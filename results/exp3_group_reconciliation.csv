@@ -1,0 +1,3 @@
+group,members,child_sum,group_phi,error
+credit_inputs,"['launch_point', 'macro', 'model_suite']",-0.1663167704779704,-0.1663167704779704,0.0
+management_inputs,"['biz_assumptions', 'overlays']",0.028232333509917718,0.028232333509917718,0.0

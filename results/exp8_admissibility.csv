@@ -1,0 +1,8 @@
+,black_box,grouped_players,continuous_differentiable,invalid_hybrids_ok,exact_reconciliation,order_independent
+sequential_walk,True,True,True,False,True,False
+exact_shapley,True,True,True,False,True,True
+hierarchical_shapley,True,True,True,False,True,True
+permutation_shap,True,True,True,False,True,True
+kernel_shap,True,True,True,False,True,True
+integrated_gradients,False,False,True,False,True,False
+gradient_shap,False,False,True,False,True,True
